@@ -1,0 +1,1145 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NADA SPORT</title>
+    <!-- Bootstrap 5 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body id="home" class="overflow-x-hidden">
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar text-center py-2 px-3">
+      <span
+        >GRATIS ONGKIR SELURUH INDONESIA & GARANSI TUKAR UKURAN 7 HARI UNTUK
+        SETIAP PEMBELIAN</span
+      >
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="sticky-top bg-white border-bottom">
+      <nav class="navbar navbar-expand-lg py-2 py-lg-3">
+        <div class="container">
+          <a class="navbar-brand" href="#home">NADA<span>SPORT</span></a>
+
+          <!-- Mobile Icons -->
+          <div class="d-flex align-items-center gap-3 order-lg-3">
+            <button
+              class="btn btn-link text-dark p-0 position-relative"
+              data-bs-toggle="offcanvas"
+              data-bs-target="#cartOffcanvas"
+              aria-label="Keranjang Belanja"
+            >
+              <i class="bi bi-bag fs-5"></i>
+              <span
+                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-dark"
+                id="cartBadge"
+                >0</span
+              >
+            </button>
+            <button
+              class="navbar-toggler border-0 p-1"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarNav"
+              aria-label="Toggle navigation"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+          </div>
+
+          <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
+            <ul
+              class="navbar-nav mx-auto gap-lg-4 mt-3 mt-lg-0 text-uppercase small fw-semibold tracking-wide"
+            >
+              <li class="nav-item">
+                <a class="nav-link active" href="#home">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#brands">Brands</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#kategori-sepatu">Footwear</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#katalog">Bestsellers</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#journal">Shoe Care Guide</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#kontak">Kontak</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- 1. Full-Width Hero Editorial Carousel (Auto-Slide) -->
+    <section class="hero-section">
+      <div
+        id="heroCarousel"
+        class="carousel slide carousel-fade"
+        data-bs-ride="carousel"
+        data-bs-interval="4000"
+        data-bs-pause="false"
+      >
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#heroCarousel"
+            data-bs-slide-to="0"
+            class="active"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#heroCarousel"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#heroCarousel"
+            data-bs-slide-to="2"
+            aria-label="Slide 3"
+          ></button>
+        </div>
+        <div class="carousel-inner">
+          <!-- Slide 1: hero-sepatu-1.jpg -->
+          <div class="carousel-item active">
+            <div
+              class="hero-slide"
+              style="
+                background-image:
+                  linear-gradient(
+                    115deg,
+                    rgba(15, 23, 42, 0.88) 35%,
+                    rgba(2, 132, 199, 0.45) 75%,
+                    rgba(239, 68, 68, 0.35) 100%
+                  ),
+                  url(&quot;assets/images/hero-sepatu-1.jpg&quot;);
+              "
+            >
+              <div class="container h-100 d-flex align-items-center py-5">
+                <div class="hero-content text-white col-lg-6">
+                  <span
+                    class="text-uppercase letter-spacing-2 small text-gold fw-semibold d-block mb-2"
+                    >New Season Drop 2026</span
+                  >
+                  <h1 class="font-serif fw-bold mb-3 hero-heading">
+                    The Art of Modern Footwear
+                  </h1>
+                  <p class="lead text-white-50 fs-6 mb-4">
+                    Temukan koleksi sneakers ikonik, sepatu kulit handcrafted,
+                    dan sepatu lari berperforma tinggi dengan desain elegan
+                    untuk setiap langkah Anda.
+                  </p>
+                  <div class="d-flex flex-wrap gap-2 gap-sm-3">
+                    <a
+                      href="#katalog"
+                      class="btn btn-gold px-4 py-2 text-uppercase small fw-bold"
+                      >Belanja Koleksi</a
+                    >
+                    <a
+                      href="#kategori-sepatu"
+                      class="btn btn-outline-light px-4 py-2 text-uppercase small fw-bold"
+                      >Eksplorasi Gaya</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2: hero-sepatu-2.jpg -->
+          <div class="carousel-item">
+            <div
+              class="hero-slide"
+              style="
+                background-image:
+                  linear-gradient(
+                    115deg,
+                    rgba(15, 23, 42, 0.88) 35%,
+                    rgba(2, 132, 199, 0.45) 75%,
+                    rgba(239, 68, 68, 0.35) 100%
+                  ),
+                  url(&quot;assets/images/hero-sepatu-2.jpg&quot;);
+              "
+            >
+              <div class="container h-100 d-flex align-items-center py-5">
+                <div class="hero-content text-white col-lg-6">
+                  <span
+                    class="text-uppercase letter-spacing-2 small text-gold fw-semibold d-block mb-2"
+                    >Handcrafted Leather Series</span
+                  >
+                  <h1 class="font-serif fw-bold mb-3 hero-heading">
+                    Oxford, Loafers & Chelsea Boots
+                  </h1>
+                  <p class="lead text-white-50 fs-6 mb-4">
+                    Dibuat dari kulit sapi full-grain pilihan dengan konstruksi
+                    Goodyear Welt yang kokoh, mewah, dan nyaman dipakai
+                    sepanjang hari.
+                  </p>
+                  <a
+                    href="#katalog"
+                    class="btn btn-gold px-4 py-2 text-uppercase small fw-bold"
+                    >Lihat Sepatu Formal</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3: hero-sepatu-3.jpg -->
+          <div class="carousel-item">
+            <div
+              class="hero-slide"
+              style="
+                background-image:
+                  linear-gradient(
+                    115deg,
+                    rgba(15, 23, 42, 0.88) 35%,
+                    rgba(2, 132, 199, 0.45) 75%,
+                    rgba(239, 68, 68, 0.35) 100%
+                  ),
+                  url(&quot;assets/images/hero-sepatu-3.jpg&quot;);
+              "
+            >
+              <div class="container h-100 d-flex align-items-center py-5">
+                <div class="hero-content text-white col-lg-6">
+                  <span
+                    class="text-uppercase letter-spacing-2 small text-gold fw-semibold d-block mb-2"
+                    >Performance & Streetwear</span
+                  >
+                  <h1 class="font-serif fw-bold mb-3 hero-heading">
+                    Engineered for All-Day Comfort
+                  </h1>
+                  <p class="lead text-white-50 fs-6 mb-4">
+                    Teknologi bantalan responsif dan material breathable mesh
+                    untuk aktivitas harian maupun olahraga lari jarak jauh.
+                  </p>
+                  <a
+                    href="#katalog"
+                    class="btn btn-gold px-4 py-2 text-uppercase small fw-bold"
+                    >Pilih Sneakers</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Featured Brands Strip -->
+    <section id="brands" class="py-4 bg-white border-bottom">
+      <div class="container">
+        <p
+          class="text-center text-muted text-uppercase small letter-spacing-2 mb-3"
+        >
+          Official Authorized Retailer For
+        </p>
+        <div class="row text-center align-items-center g-3 brand-strip">
+          <div class="col-4 col-md-2">
+            <span class="brand-logo">ATELIER MILANO</span>
+          </div>
+          <div class="col-4 col-md-2">
+            <span class="brand-logo">URBAN STRIDE</span>
+          </div>
+          <div class="col-4 col-md-2">
+            <span class="brand-logo">HERITAGE BOOT CO.</span>
+          </div>
+          <div class="col-4 col-md-2">
+            <span class="brand-logo">VELOCE RUN</span>
+          </div>
+          <div class="col-4 col-md-2">
+            <span class="brand-logo">MAISON CUIR</span>
+          </div>
+          <div class="col-4 col-md-2">
+            <span class="brand-logo">KINETIC LAB</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Shop by Category / Footwear Collection Banners -->
+    <section id="kategori-sepatu" class="container my-5 py-2">
+      <div class="text-center mb-4">
+        <span class="text-uppercase text-gold small fw-bold letter-spacing-2"
+          >Curated Collections</span
+        >
+        <h2 class="font-serif display-6 fw-bold mt-1">
+          Belanja Berdasarkan Kategori
+        </h2>
+      </div>
+      <div class="row g-3 g-md-4">
+        <div class="col-12 col-md-4">
+          <div
+            class="category-card position-relative overflow-hidden"
+            onclick="filterByCategoryFromBanner('Women')"
+          >
+            <img
+              src="assets/images/cat-women-shoes.jpg"
+              alt="Women Footwear"
+              class="w-100 h-100 object-fit-cover"
+            />
+            <div
+              class="category-overlay d-flex flex-column justify-content-end p-4 text-white"
+            >
+              <span class="small text-uppercase letter-spacing-2 text-gold"
+                >Heels, Flats & Sneakers</span
+              >
+              <h3 class="font-serif fw-bold mb-2">Women's Footwear</h3>
+              <span class="small text-decoration-underline"
+                >Jelajahi Koleksi <i class="bi bi-arrow-right"></i
+              ></span>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div
+            class="category-card position-relative overflow-hidden"
+            onclick="filterByCategoryFromBanner('Men')"
+          >
+            <img
+              src="assets/images/cat-men-shoes.jpg"
+              alt="Men Footwear"
+              class="w-100 h-100 object-fit-cover"
+            />
+            <div
+              class="category-overlay d-flex flex-column justify-content-end p-4 text-white"
+            >
+              <span class="small text-uppercase letter-spacing-2 text-gold"
+                >Oxford, Loafers & Boots</span
+              >
+              <h3 class="font-serif fw-bold mb-2">Men's Footwear</h3>
+              <span class="small text-decoration-underline"
+                >Jelajahi Koleksi <i class="bi bi-arrow-right"></i
+              ></span>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div
+            class="category-card position-relative overflow-hidden"
+            onclick="filterByCategoryFromBanner('Unisex & Sport')"
+          >
+            <img
+              src="assets/images/cat-unisex-shoes.jpg"
+              alt="Unisex & Running"
+              class="w-100 h-100 object-fit-cover"
+            />
+            <div
+              class="category-overlay d-flex flex-column justify-content-end p-4 text-white"
+            >
+              <span class="small text-uppercase letter-spacing-2 text-gold"
+                >Running & Street Sneakers</span
+              >
+              <h3 class="font-serif fw-bold mb-2">Unisex & Sport</h3>
+              <span class="small text-decoration-underline"
+                >Jelajahi Koleksi <i class="bi bi-arrow-right"></i
+              ></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Katalog Sepatu (sepatu-1.jpg s.d. sepatu-6.jpg dirender via JS) -->
+    <section id="katalog" class="container my-5 py-3">
+      <div
+        class="d-flex flex-column flex-md-row justify-content-between align-items-md-end border-bottom pb-3 mb-4 gap-3"
+      >
+        <div>
+          <span class="text-uppercase text-gold small fw-bold letter-spacing-2"
+            >Our Footwear Lineup</span
+          >
+          <h2 class="font-serif display-6 fw-bold mb-0">
+            Koleksi Sepatu Pilihan
+          </h2>
+        </div>
+        <!-- Search & Sort -->
+        <div class="d-flex flex-wrap gap-2 w-100 w-md-auto">
+          <div class="input-group input-group-sm katalog-search">
+            <span class="input-group-text bg-white border-end-0"
+              ><i class="bi bi-search"></i
+            ></span>
+            <input
+              type="text"
+              id="searchInput"
+              class="form-control border-start-0"
+              placeholder="Cari sepatu / brand / bahan..."
+            />
+          </div>
+          <select
+            id="sortSelect"
+            class="form-select form-select-sm katalog-sort"
+          >
+            <option value="featured">Urutkan: Terpopuler</option>
+            <option value="price-asc">Harga: Terendah</option>
+            <option value="price-desc">Harga: Tertinggi</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <!-- Sidebar Filter -->
+        <aside class="col-lg-3">
+          <div class="bg-white p-3 p-md-4 border">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h6 class="text-uppercase fw-bold small mb-0 letter-spacing-1">
+                Filter Produk
+              </h6>
+              <button
+                id="resetFilterBtn"
+                class="btn btn-link btn-sm text-muted p-0 text-decoration-none"
+              >
+                Reset
+              </button>
+            </div>
+
+            <!-- Filter Kategori Gender -->
+            <div class="mb-4">
+              <div class="fw-semibold small text-uppercase mb-2">Kategori</div>
+              <div class="d-flex flex-column gap-2" id="genderFilters">
+                <button
+                  class="filter-sidebar-btn active text-start"
+                  data-gender="Semua"
+                >
+                  Semua Koleksi
+                </button>
+                <button
+                  class="filter-sidebar-btn text-start"
+                  data-gender="Women"
+                >
+                  Women
+                </button>
+                <button class="filter-sidebar-btn text-start" data-gender="Men">
+                  Men
+                </button>
+                <button
+                  class="filter-sidebar-btn text-start"
+                  data-gender="Unisex & Sport"
+                >
+                  Unisex & Sport
+                </button>
+              </div>
+            </div>
+
+            <!-- Filter Model / Gaya Sepatu -->
+            <div class="mb-2">
+              <div class="fw-semibold small text-uppercase mb-2">
+                Model Sepatu (Style)
+              </div>
+              <div class="d-flex flex-wrap gap-1" id="styleFilters">
+                <button class="style-pill active" data-style="Semua">
+                  Semua
+                </button>
+                <button class="style-pill" data-style="Sneakers">
+                  Sneakers
+                </button>
+                <button class="style-pill" data-style="Formal Leather">
+                  Formal Leather
+                </button>
+                <button class="style-pill" data-style="Running">Running</button>
+                <button class="style-pill" data-style="Boots">Boots</button>
+                <button class="style-pill" data-style="Heels & Loafers">
+                  Heels & Loafers
+                </button>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Product Grid (sepatu-1.jpg s.d. sepatu-6.jpg) -->
+        <div class="col-lg-9">
+          <div class="row g-3 g-md-4" id="productGrid">
+            <!-- Dirender oleh js/script.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Editorial Banner Promo (editorial-shoes.jpg) -->
+    <section class="container my-5">
+      <div class="row g-0 bg-dark text-white overflow-hidden">
+        <div class="col-md-6">
+          <img
+            src="assets/images/editorial-shoes.jpg"
+            alt="Sneaker of the Month"
+            class="w-100 h-100 object-fit-cover editorial-img"
+          />
+        </div>
+        <div
+          class="col-md-6 p-4 p-lg-5 d-flex flex-column justify-content-center"
+        >
+          <span
+            class="text-uppercase text-gold small fw-bold letter-spacing-2 mb-2"
+            >Footwear of The Month</span
+          >
+          <h2 class="font-serif display-6 fw-bold mb-3">
+            Atelier Milano — Cortina Calfskin Sneaker
+          </h2>
+          <p class="text-white-50 small mb-4">
+            Sepatu sneakers minimalis berbahan kulit anak sapi Italia (Italian
+            Nappa Leather) dengan sol karet Margom yang dijahit tangan untuk
+            kenyamanan maksimal.
+          </p>
+          <div class="row g-3 mb-4 small border-top border-secondary pt-3">
+            <div class="col-12 col-sm-4">
+              <div class="text-gold fw-bold">Upper Material</div>
+              <div class="text-white-50">Italian Calfskin</div>
+            </div>
+            <div class="col-12 col-sm-4">
+              <div class="text-gold fw-bold">Insole</div>
+              <div class="text-white-50">Ortholite Memory</div>
+            </div>
+            <div class="col-12 col-sm-4">
+              <div class="text-gold fw-bold">Outsole</div>
+              <div class="text-white-50">Stitched Rubber</div>
+            </div>
+          </div>
+          <div>
+            <button
+              onclick="openProductModal(1)"
+              class="btn btn-gold px-4 py-2 text-uppercase small fw-bold w-100 w-sm-auto"
+            >
+              Pilih Ukuran & Detail
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Shoe Care Guide / Footwear Journal (journal-shoes-1.jpg s.d. 3.jpg) -->
+    <section id="journal" class="container my-5 py-3">
+      <div class="text-center mb-4">
+        <span class="text-uppercase text-gold small fw-bold letter-spacing-2"
+          >Footwear Journal</span
+        >
+        <h2 class="font-serif display-6 fw-bold mt-1">
+          Panduan Memilih & Merawat Sepatu
+        </h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card border-0 bg-white h-100">
+            <img
+              src="assets/images/journal-shoes-1.jpg"
+              class="card-img-top journal-img"
+              alt="Perawatan Kulit"
+            />
+            <div class="card-body p-4">
+              <span class="text-gold small text-uppercase fw-bold"
+                >Leather Care 101</span
+              >
+              <h5 class="font-serif fw-bold mt-2">
+                Cara Merawat Sepatu Kulit Asli Agar Awet
+              </h5>
+              <p class="text-muted small mb-0">
+                Gunakan shoe tree berbahan kayu cedar setelah pemakaian dan
+                aplikasikan leather conditioner secara berkala agar kulit tetap
+                lentur.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card border-0 bg-white h-100">
+            <img
+              src="assets/images/journal-shoes-2.jpg"
+              class="card-img-top journal-img"
+              alt="Panduan Ukuran"
+            />
+            <div class="card-body p-4">
+              <span class="text-gold small text-uppercase fw-bold"
+                >Sizing Guide</span
+              >
+              <h5 class="font-serif fw-bold mt-2">
+                Tips Mengukur Panjang Kaki (CM) yang Akurat
+              </h5>
+              <p class="text-muted small mb-0">
+                Ukur panjang telapak kaki Anda di sore hari saat ukuran kaki
+                berada pada titik maksimal, lalu sisakan ruang 0,5 cm untuk
+                kenyamanan.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card border-0 bg-white h-100">
+            <img
+              src="assets/images/journal-shoes-3.jpg"
+              class="card-img-top journal-img"
+              alt="Membersihkan Sneakers"
+            />
+            <div class="card-body p-4">
+              <span class="text-gold small text-uppercase fw-bold"
+                >Sneaker Cleaning</span
+              >
+              <h5 class="font-serif fw-bold mt-2">
+                Membersihkan Midsole & Suede Tanpa Merusak
+              </h5>
+              <p class="text-muted small mb-0">
+                Hindari merendam sepatu suede di dalam air. Gunakan sikat bulu
+                halus khusus dan cairan pembersih pH-netral untuk menjaga warna.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Store Value Proposition / Trust Badges -->
+    <section class="bg-white border-top border-bottom py-5">
+      <div class="container">
+        <div class="row g-4 text-center">
+          <div class="col-6 col-md-3">
+            <i class="bi bi-patch-check fs-2 text-gold"></i>
+            <h6 class="fw-bold mt-2 mb-1">100% Authentic Footwear</h6>
+            <p class="text-muted small mb-0">
+              Jaminan produk original & garansi resmi
+            </p>
+          </div>
+          <div class="col-6 col-md-3">
+            <i class="bi bi-arrow-repeat fs-2 text-gold"></i>
+            <h6 class="fw-bold mt-2 mb-1">7-Day Size Exchange</h6>
+            <p class="text-muted small mb-0">
+              Gratis penukaran ukuran jika kurang pas
+            </p>
+          </div>
+          <div class="col-6 col-md-3">
+            <i class="bi bi-box-seam fs-2 text-gold"></i>
+            <h6 class="fw-bold mt-2 mb-1">Double-Box Protection</h6>
+            <p class="text-muted small mb-0">
+              Pengiriman aman agar box sepatu tetap mulus
+            </p>
+          </div>
+          <div class="col-6 col-md-3">
+            <i class="bi bi-chat-heart fs-2 text-gold"></i>
+            <h6 class="fw-bold mt-2 mb-1">Fitting Consultation</h6>
+            <p class="text-muted small mb-0">
+              Konsultasi ukuran & model via WhatsApp
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Kontak & Butik Kami -->
+    <section id="kontak" class="container my-5 py-3">
+      <div class="bg-white border p-4 p-md-5">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-6">
+            <span
+              class="text-uppercase text-gold small fw-bold letter-spacing-2"
+              >Flagship Store & Concierge</span
+            >
+            <h2 class="font-serif display-6 fw-bold mt-1 mb-3">
+              Konsultasi Ukuran & Layanan Pelanggan
+            </h2>
+            <p class="text-muted small mb-4">
+              Ragu memilih ukuran (EU / US / CM) atau model sepatu yang sesuai
+              untuk acara formal maupun olahraga? Footwear Specialist kami siap
+              membantu.
+            </p>
+            <div class="d-flex flex-column gap-3 small">
+              <div>
+                <strong>Flagship Store:</strong> Senayan City Level 1, Jl. Asia
+                Afrika, Jakarta Pusat
+              </div>
+              <div>
+                <strong>WhatsApp Concierge:</strong> +62 838-9738-3272 (Setiap
+                Hari, 10.00 - 21.00 WIB)
+              </div>
+              <div><strong>Email:</strong> betawidesign007@gmail.com</div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="bg-light p-3 p-sm-4">
+              <h6 class="text-uppercase fw-bold small mb-3">
+                Tanya Stok & Ukuran ke Footwear Specialist
+              </h6>
+              <form id="contactForm">
+                <div class="mb-3">
+                  <input
+                    type="text"
+                    class="form-control form-control-sm"
+                    id="contactName"
+                    placeholder="Nama Anda"
+                    required
+                  />
+                </div>
+                <div class="mb-3">
+                  <textarea
+                    class="form-control form-control-sm"
+                    id="contactMessage"
+                    rows="3"
+                    placeholder="Tulis model sepatu atau ukuran kaki Anda (misal: ukuran 42 EU / 26.5 cm)..."
+                    required
+                  ></textarea>
+                </div>
+                <button
+                  type="submit"
+                  class="btn btn-dark w-100 py-2 text-uppercase small fw-bold"
+                >
+                  <i class="bi bi-whatsapp me-2"></i>Konsultasi via WhatsApp
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+      <div class="container">
+        <div class="row g-4 pb-4 border-bottom border-secondary">
+          <div class="col-lg-4">
+            <a class="navbar-brand text-white" href="#home"
+              >SOLE<span>CRAFT</span></a
+            >
+            <p class="text-white-50 small mt-3">
+              Destinasi sepatu premium, sneakers ikonik, dan sepatu kulit
+              handcrafted terpercaya di Indonesia.
+            </p>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h6 class="text-uppercase small fw-bold text-gold mb-3">
+              Kategori
+            </h6>
+            <ul
+              class="list-unstyled small text-white-50 d-flex flex-column gap-2"
+            >
+              <li>
+                <a href="#katalog" class="text-reset text-decoration-none"
+                  >Women Footwear</a
+                >
+              </li>
+              <li>
+                <a href="#katalog" class="text-reset text-decoration-none"
+                  >Men Footwear</a
+                >
+              </li>
+              <li>
+                <a href="#katalog" class="text-reset text-decoration-none"
+                  >Running & Sport</a
+                >
+              </li>
+              <li>
+                <a href="#katalog" class="text-reset text-decoration-none"
+                  >Leather Boots</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-3">
+            <h6 class="text-uppercase small fw-bold text-gold mb-3">Layanan</h6>
+            <ul
+              class="list-unstyled small text-white-50 d-flex flex-column gap-2"
+            >
+              <li>
+                <a href="#journal" class="text-reset text-decoration-none"
+                  >Shoe Care Guide</a
+                >
+              </li>
+              <li>
+                <a href="#kontak" class="text-reset text-decoration-none"
+                  >Lokasi Butik</a
+                >
+              </li>
+              <li>
+                <a href="#kontak" class="text-reset text-decoration-none"
+                  >Tukar Ukuran</a
+                >
+              </li>
+              <li>
+                <a href="#kontak" class="text-reset text-decoration-none"
+                  >Garansi Keaslian</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-3">
+            <h6 class="text-uppercase small fw-bold text-gold mb-3">
+              Newsletter
+            </h6>
+            <p class="text-white-50 small">
+              Dapatkan info rilis sneakers terbaru & penawaran eksklusif.
+            </p>
+            <div class="input-group input-group-sm">
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Alamat email Anda"
+              />
+              <button class="btn btn-gold fw-bold" type="button">Daftar</button>
+            </div>
+          </div>
+        </div>
+        <div class="text-center text-white-50 small pt-4">
+          &copy; 2026 <strong>SOLECRAFT</strong> Indonesia. All Rights Reserved.
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modal Detail Sepatu, Spesifikasi Material & Pilihan Ukuran (EU) -->
+    <div class="modal fade" id="productModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content border-0 rounded-0 overflow-hidden">
+          <div class="modal-header border-0 pb-0">
+            <span
+              class="text-uppercase small fw-bold text-gold letter-spacing-1"
+              id="modalBrand"
+              >BRAND</span
+            >
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body p-3 p-md-4">
+            <div class="row g-4 align-items-center">
+              <div class="col-md-5">
+                <img
+                  src=""
+                  id="modalImg"
+                  class="img-fluid w-100 object-fit-cover modal-shoe-img"
+                  alt="Detail Sepatu"
+                />
+              </div>
+              <div class="col-md-7">
+                <span
+                  class="badge bg-light text-dark border mb-2"
+                  id="modalCategory"
+                  >Kategori</span
+                >
+                <h3 class="font-serif fw-bold mb-1" id="modalTitle">
+                  Nama Sepatu
+                </h3>
+                <div class="text-muted small mb-2" id="modalColorway">
+                  Colorway
+                </div>
+                <p class="fw-bold fs-4 text-dark mb-3" id="modalPrice">Rp 0</p>
+                <p class="text-secondary small mb-3" id="modalDesc">
+                  Deskripsi lengkap sepatu.
+                </p>
+
+                <!-- Spesifikasi Konstruksi Sepatu -->
+                <div
+                  class="bg-light p-3 mb-3 small border-start border-3 border-dark"
+                >
+                  <div
+                    class="fw-bold text-uppercase mb-2"
+                    style="font-size: 0.72rem"
+                  >
+                    Footwear Specifications
+                  </div>
+                  <div class="mb-1">
+                    <strong>Upper:</strong> <span id="modalUpper">-</span>
+                  </div>
+                  <div class="mb-1">
+                    <strong>Midsole / Insole:</strong>
+                    <span id="modalInsole">-</span>
+                  </div>
+                  <div>
+                    <strong>Outsole:</strong> <span id="modalOutsole">-</span>
+                  </div>
+                </div>
+
+                <!-- Pilihan Ukuran Sepatu (EU) -->
+                <div class="mb-4">
+                  <div
+                    class="fw-bold text-uppercase small mb-2"
+                    style="font-size: 0.75rem"
+                  >
+                    Pilih Ukuran (EU):
+                  </div>
+                  <div class="d-flex flex-wrap gap-2" id="modalSizeSelector">
+                    <!-- Render tombol ukuran via JS -->
+                  </div>
+                </div>
+
+                <!-- Baris Tombol Utama: Tambah ke Tas, Tanya Stok WA & Pesan Sekarang -->
+                <div class="d-flex flex-column gap-2">
+                  <div class="d-flex flex-column flex-sm-row gap-2">
+                    <button
+                      id="modalAddToCartBtn"
+                      class="btn btn-dark flex-grow-1 py-2 text-uppercase small fw-bold"
+                    >
+                      <i class="bi bi-bag-plus me-1"></i> Tambah ke Tas
+                    </button>
+                    <a
+                      href="#"
+                      id="modalWaBtn"
+                      target="_blank"
+                      class="btn btn-outline-success py-2 px-3 small fw-bold"
+                    >
+                      <i class="bi bi-whatsapp me-1"></i> Tanya Stok WA
+                    </a>
+                  </div>
+                  <button
+                    type="button"
+                    id="modalOrderNowBtn"
+                    class="btn btn-gold w-100 py-2 text-uppercase small fw-bold"
+                  >
+                    <i class="bi bi-lightning-charge-fill me-1"></i> Pesan
+                    Sekarang
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Offcanvas Shopping Bag -->
+    <div
+      class="offcanvas offcanvas-end"
+      tabindex="-1"
+      id="cartOffcanvas"
+      aria-labelledby="cartOffcanvasLabel"
+    >
+      <div class="offcanvas-header border-bottom">
+        <h5 class="offcanvas-title font-serif fw-bold" id="cartOffcanvasLabel">
+          Shopping Bag Anda
+        </h5>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="offcanvas"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="offcanvas-body d-flex flex-column">
+        <div id="cartItemsContainer" class="flex-grow-1 overflow-auto">
+          <!-- Item keranjang dirender via JS -->
+        </div>
+        <div class="border-top pt-3 mt-3">
+          <div class="d-flex justify-content-between fw-bold mb-3">
+            <span>Subtotal</span>
+            <span id="cartSubtotal">Rp 0</span>
+          </div>
+          <button
+            id="checkoutWaBtn"
+            class="btn btn-dark w-100 py-2 text-uppercase small fw-bold"
+          >
+            <i class="bi bi-clipboard-check me-2"></i>Lanjut Isi Form Pesanan
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal Form Pengisian Data Pesanan Sebelum Kirim ke WhatsApp -->
+    <div
+      class="modal fade"
+      id="checkoutFormModal"
+      tabindex="-1"
+      aria-labelledby="checkoutFormModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content border-0 rounded-0 overflow-hidden">
+          <div
+            class="modal-header text-white border-0"
+            style="background: linear-gradient(90deg, #0f172a, #0284c7)"
+          >
+            <div>
+              <span
+                class="text-uppercase small fw-bold d-block"
+                style="color: #38bdf8; letter-spacing: 1px"
+                >Langkah Terakhir</span
+              >
+              <h5
+                class="modal-title font-serif fw-bold mb-0"
+                id="checkoutFormModalLabel"
+              >
+                Form Pengisian Data Pesanan
+              </h5>
+            </div>
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+
+          <form id="orderCheckoutForm">
+            <div class="modal-body p-3 p-md-4">
+              <!-- Ringkasan Item Pesanan -->
+              <div
+                class="p-3 mb-4 rounded"
+                style="background-color: #f0f9ff; border: 1px solid #bae6fd"
+              >
+                <div
+                  class="fw-bold small text-uppercase mb-2"
+                  style="color: #0284c7"
+                >
+                  <i class="bi bi-bag-check me-1"></i> Ringkasan Sepatu Dipesan
+                </div>
+                <div id="checkoutOrderSummary" class="small"></div>
+                <div
+                  class="d-flex justify-content-between fw-bold mt-2 pt-2 border-top"
+                  style="border-color: #bae6fd !important"
+                >
+                  <span>Total Tagihan Produk</span>
+                  <span id="checkoutModalTotal" style="color: #ef4444"
+                    >Rp 0</span
+                  >
+                </div>
+              </div>
+
+              <!-- Input Data Pemesan -->
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label
+                    for="orderCustomerName"
+                    class="form-label small fw-bold text-uppercase"
+                    >Nama Lengkap Penerima *</label
+                  >
+                  <input
+                    type="text"
+                    class="form-control form-control-sm"
+                    id="orderCustomerName"
+                    placeholder="Contoh: Budi Santoso"
+                    required
+                  />
+                </div>
+                <div class="col-md-6">
+                  <label
+                    for="orderCustomerPhone"
+                    class="form-label small fw-bold text-uppercase"
+                    >Nomor WhatsApp Aktif *</label
+                  >
+                  <input
+                    type="tel"
+                    class="form-control form-control-sm"
+                    id="orderCustomerPhone"
+                    placeholder="Contoh: 081234567890"
+                    required
+                  />
+                </div>
+                <div class="col-12">
+                  <label
+                    for="orderCustomerAddress"
+                    class="form-label small fw-bold text-uppercase"
+                    >Alamat Pengiriman Lengkap *</label
+                  >
+                  <textarea
+                    class="form-control form-control-sm"
+                    id="orderCustomerAddress"
+                    rows="2"
+                    placeholder="Nama jalan, nomor rumah, RT/RW, kelurahan, kecamatan, kota/kabupaten & kode pos..."
+                    required
+                  ></textarea>
+                </div>
+                <div class="col-md-6">
+                  <label
+                    for="orderShippingMethod"
+                    class="form-label small fw-bold text-uppercase"
+                    >Metode Pengiriman *</label
+                  >
+                  <select
+                    class="form-select form-select-sm"
+                    id="orderShippingMethod"
+                    required
+                  >
+                    <option value="Gratis Ongkir Reguler (Double-Box)">
+                      Gratis Ongkir Reguler (Double-Box)
+                    </option>
+                    <option value="Instant / Same Day Courier">
+                      Instant / Same Day Courier
+                    </option>
+                    <option value="Ambil di Flagship Store (Senayan City)">
+                      Ambil di Flagship Store (Senayan City)
+                    </option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label
+                    for="orderPaymentMethod"
+                    class="form-label small fw-bold text-uppercase"
+                    >Metode Pembayaran *</label
+                  >
+                  <select
+                    class="form-select form-select-sm"
+                    id="orderPaymentMethod"
+                    required
+                  >
+                    <option value="Transfer Bank (BCA / Mandiri / BNI)">
+                      Transfer Bank (BCA / Mandiri / BNI)
+                    </option>
+                    <option value="QRIS / E-Wallet (GoPay / OVO / DANA)">
+                      QRIS / E-Wallet (GoPay / OVO / DANA)
+                    </option>
+                    <option value="Debit / Kartu Kredit di Butik">
+                      Debit / Kartu Kredit di Butik
+                    </option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label
+                    for="orderNotes"
+                    class="form-label small fw-bold text-uppercase"
+                    >Catatan Tambahan (Opsional)</label
+                  >
+                  <input
+                    type="text"
+                    class="form-control form-control-sm"
+                    id="orderNotes"
+                    placeholder="Contoh: Tolong sertakan kaoskaki tambahan / patokan rumah..."
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="modal-footer border-0 bg-light d-flex flex-column flex-sm-row justify-content-between gap-2 px-3 px-md-4 py-3"
+            >
+              <button
+                type="button"
+                class="btn btn-outline-secondary btn-sm px-3"
+                data-bs-dismiss="modal"
+              >
+                <i class="bi bi-arrow-left me-1"></i> Kembali Edit Tas
+              </button>
+              <button
+                type="submit"
+                class="btn btn-gold px-4 py-2 text-uppercase small fw-bold"
+              >
+                <i class="bi bi-whatsapp me-2"></i> Kirim Pesanan via WhatsApp
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
