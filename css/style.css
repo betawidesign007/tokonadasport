@@ -1,0 +1,417 @@
+/* =========================================
+   1. VARIABEL TEMA: BIRU MUDA, MERAH & ORANYE
+   ========================================= */
+:root {
+  --sky-light: #f0f9ff; /* Latar belakang halaman lembut */
+  --sky-soft: #e0f2fe; /* Latar kartu filter & kotak spesifikasi */
+  --sky-primary: #38bdf8; /* Biru muda utama */
+  --sky-dark: #0284c7; /* Biru cerah untuk teks aksen */
+  --navy-deep: #0f172a; /* Biru gelap pengganti hitam pekat */
+  --red-accent: #ef4444; /* Merah untuk badge, promo & sorotan */
+  --red-hover: #dc2626;
+  --orange-accent: #f97316; /* Oranye untuk tombol utama & interaksi */
+  --orange-hover: #ea580c;
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background-color: var(--sky-light);
+  color: var(--text-main);
+  overflow-x: hidden;
+}
+
+.font-serif {
+  font-family: "Cormorant Garamond", serif;
+}
+
+.letter-spacing-1 {
+  letter-spacing: 1px;
+}
+
+.letter-spacing-2 {
+  letter-spacing: 2px;
+}
+
+/* =========================================
+   2. ANNOUNCEMENT BAR & NAVBAR
+   ========================================= */
+.announcement-bar {
+  background: linear-gradient(90deg, var(--red-accent), var(--orange-accent));
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+header.sticky-top {
+  background-color: #ffffff !important;
+  border-bottom: 2px solid var(--sky-soft) !important;
+  box-shadow: 0 2px 12px rgba(2, 132, 199, 0.06);
+}
+
+.navbar-brand {
+  font-weight: 800;
+  letter-spacing: 2px;
+  font-size: 1.45rem;
+  color: var(--navy-deep);
+}
+
+.navbar-brand span {
+  color: var(--sky-dark);
+}
+
+.navbar .nav-link {
+  color: var(--text-main);
+  transition: color 0.25s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: var(--orange-accent);
+}
+
+#cartBadge {
+  background-color: var(--red-accent) !important;
+  color: #ffffff;
+  font-size: 0.68rem;
+}
+
+/* =========================================
+   3. AKSEN WARNA (.text-gold & .btn-gold)
+   ========================================= */
+.text-gold {
+  color: var(--sky-primary) !important;
+}
+
+section:not(.hero-section):not(.bg-dark) .text-gold,
+.card .text-gold,
+#productModal .text-gold {
+  color: var(--sky-dark) !important;
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, var(--orange-accent), var(--red-accent));
+  border: none;
+  color: #ffffff !important;
+  transition: all 0.25s ease;
+}
+
+.btn-gold:hover {
+  background: linear-gradient(135deg, var(--orange-hover), var(--red-hover));
+  color: #ffffff !important;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(239, 68, 68, 0.28);
+}
+
+.btn-dark {
+  background-color: var(--navy-deep);
+  border-color: var(--navy-deep);
+  color: #ffffff;
+  transition: all 0.25s ease;
+}
+
+.btn-dark:hover {
+  background-color: var(--orange-accent);
+  border-color: var(--orange-accent);
+  color: #ffffff;
+}
+
+/* =========================================
+   4. HERO CAROUSEL
+   ========================================= */
+.hero-slide {
+  min-height: 540px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+}
+
+.hero-heading {
+  font-size: clamp(1.9rem, 4vw, 3.35rem);
+  line-height: 1.15;
+}
+
+.carousel-indicators [data-bs-target] {
+  background-color: var(--sky-primary);
+}
+
+.carousel-indicators .active {
+  background-color: var(--orange-accent);
+}
+
+/* =========================================
+   5. BRAND STRIP & KATEGORI BANNER
+   ========================================= */
+#brands {
+  background-color: #ffffff !important;
+  border-bottom: 1px solid var(--sky-soft) !important;
+}
+
+.brand-logo {
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 1.5px;
+  color: var(--sky-dark);
+  transition: color 0.2s ease;
+}
+
+.brand-logo:hover {
+  color: var(--red-accent);
+}
+
+.category-card {
+  height: 290px;
+  cursor: pointer;
+  border-radius: 6px;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.category-card:hover {
+  border-color: var(--orange-accent);
+  transform: translateY(-4px);
+}
+
+.category-card img {
+  transition: transform 0.5s ease;
+}
+
+.category-card:hover img {
+  transform: scale(1.06);
+}
+
+.category-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(15, 23, 42, 0.9) 10%,
+    rgba(2, 132, 199, 0.28) 65%,
+    transparent 100%
+  );
+}
+
+/* =========================================
+   6. FILTER SIDEBAR & KATALOG PRODUK
+   ========================================= */
+.filter-sidebar-btn {
+  background: transparent;
+  border: 1px solid transparent;
+  padding: 6px 10px;
+  font-size: 0.85rem;
+  color: var(--text-main);
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.filter-sidebar-btn:hover {
+  background-color: var(--sky-soft);
+  color: var(--sky-dark);
+}
+
+.filter-sidebar-btn.active {
+  background-color: var(--sky-soft);
+  border-left: 3px solid var(--red-accent);
+  color: var(--sky-dark);
+  font-weight: 700;
+}
+
+.style-pill {
+  background-color: #ffffff;
+  border: 1px solid #bae6fd;
+  color: var(--text-main);
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 20px;
+  transition: all 0.2s ease;
+}
+
+.style-pill:hover {
+  border-color: var(--orange-accent);
+  color: var(--orange-accent);
+}
+
+.style-pill.active {
+  background-color: var(--orange-accent);
+  border-color: var(--orange-accent);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.katalog-search {
+  width: 240px;
+}
+
+.katalog-sort {
+  width: 170px;
+}
+
+/* Kartu Produk di Katalog */
+.product-card {
+  border: 1px solid var(--sky-soft);
+  border-radius: 6px;
+  overflow: hidden;
+  transition: all 0.25s ease;
+}
+
+.product-card:hover {
+  border-color: var(--sky-primary);
+  box-shadow: 0 10px 24px rgba(2, 132, 199, 0.14);
+  transform: translateY(-4px);
+}
+
+.product-img-wrap {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--sky-soft);
+}
+
+.product-img-wrap img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.product-card:hover .product-img-wrap img {
+  transform: scale(1.05);
+}
+
+.product-badge-tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: var(--red-accent);
+  color: #ffffff;
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 4px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+/* Tombol Ukuran di Modal */
+.size-btn {
+  min-width: 44px;
+  border: 1px solid #bae6fd;
+  background-color: #ffffff;
+  color: var(--text-main);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.size-btn:hover {
+  border-color: var(--orange-accent);
+  color: var(--orange-accent);
+}
+
+.size-btn.active {
+  background-color: var(--orange-accent);
+  border-color: var(--orange-accent);
+  color: #ffffff;
+}
+
+/* =========================================
+   7. EDITORIAL BANNER, JOURNAL & FOOTER
+   ========================================= */
+.bg-dark {
+  background-color: var(--navy-deep) !important;
+}
+
+.editorial-img {
+  min-height: 360px;
+  max-height: 460px;
+}
+
+.journal-img {
+  height: 210px;
+  object-fit: cover;
+}
+
+#journal .card {
+  border: 1px solid var(--sky-soft) !important;
+  box-shadow: 0 4px 14px rgba(14, 165, 233, 0.06);
+}
+
+#productModal .bg-light {
+  background-color: var(--sky-soft) !important;
+  border-left-color: var(--red-accent) !important;
+}
+
+.modal-shoe-img {
+  height: 320px;
+}
+
+footer .text-gold {
+  color: var(--orange-accent) !important;
+}
+
+footer a:hover {
+  color: var(--sky-primary) !important;
+}
+
+/* =========================================
+   8. RESPONSIVE LAYAR HANDPHONE (<= 768px)
+   ========================================= */
+@media (max-width: 767.98px) {
+  .announcement-bar {
+    font-size: 0.68rem;
+    line-height: 1.4;
+  }
+
+  .hero-slide {
+    min-height: 430px;
+  }
+
+  .category-card {
+    height: 210px;
+  }
+
+  .katalog-search,
+  .katalog-sort {
+    width: 100%;
+  }
+
+  .product-img-wrap img {
+    height: 165px;
+  }
+
+  .editorial-img {
+    min-height: 240px;
+    max-height: 280px;
+  }
+
+  .journal-img {
+    height: 190px;
+  }
+
+  .modal-shoe-img {
+    height: 230px;
+  }
+}
+
+@media (max-width: 400px) {
+  #productGrid > [class*="col-"] {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .product-img-wrap img {
+    height: 205px;
+  }
+}
